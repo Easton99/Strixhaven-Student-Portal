@@ -1,0 +1,603 @@
+[
+  {
+    "id": "biblioplex",
+    "name": "The Biblioplex",
+    "region": "Central Campus",
+    "emoji": "📚",
+    "description": "The heart of Strixhaven — an enormous, impossibly organized library containing the accumulated magical knowledge of centuries. The main hall soars five stories, with floating shelves accessed by enchanted ladders and reading platforms that slowly orbit the central stacks.",
+    "vibe": "Awe-inspiring, slightly maze-like, hushed reverence",
+    "commonNPCs": [
+      "Javenesh Stoutclaw",
+      "Larine Arneza",
+      "Tilana Kapule",
+      "Cadoras Damellawar"
+    ],
+    "activities": [
+      "Research and study",
+      "Consulting restricted archives",
+      "Group study sessions",
+      "Borrowing magical texts",
+      "Encountering animated reference constructs"
+    ],
+    "tags": [
+      "central",
+      "study",
+      "library",
+      "social",
+      "all-college"
+    ],
+    "mapAreas": [
+      {
+        "key": "B1",
+        "name": "Main Entrance",
+        "desc": "The grand front steps and doors of the library. Open all day, firmly shut and magically sealed at night."
+      },
+      {
+        "key": "B2",
+        "name": "Biblioplex Lounge",
+        "desc": "A comfy lounge where students and staff unwind between shifts, with tables piled high with campus flyers, club posters and job ads."
+      },
+      {
+        "key": "B3",
+        "name": "Student Café Seating",
+        "desc": "Café-side seating that's almost always busy with students studying, snacking, gossiping or napping."
+      },
+      {
+        "key": "B4",
+        "name": "Information Desk",
+        "desc": "Where the reference librarians sit. Ask here if you can't find something in the library; they know where everything is."
+      },
+      {
+        "key": "B5",
+        "name": "Student Store",
+        "desc": "The campus shop for books, study supplies and Strixhaven-branded clothes, run by Groff Lundquist."
+      },
+      {
+        "key": "B6",
+        "name": "Biblioplex Café",
+        "desc": "The library café, known for its living root mural and painted ceiling leaves that change with the seasons."
+      },
+      {
+        "key": "B7",
+        "name": "Lecture Hall",
+        "desc": "Lecture halls for the big shared classes. The seats adjust to fit anyone, and the acoustics carry every word."
+      },
+      {
+        "key": "B8",
+        "name": "Study Area",
+        "desc": "Plain tables and chairs for quiet study, usually busy during the day."
+      },
+      {
+        "key": "B9",
+        "name": "Book Garden",
+        "desc": "Leafy indoor gardens for studying on the grass. A few friendly awakened shrubs have made themselves at home here."
+      },
+      {
+        "key": "B10",
+        "name": "Main Stacks",
+        "desc": "The library's main shelves of general and introductory books. The tightly packed stacks shuffle aside to let you through."
+      },
+      {
+        "key": "B11",
+        "name": "Hall of Oracles",
+        "desc": "A hall of statues honouring past Oracles, lit by the glowing Strixhaven Snarl at its centre. First-years start their campus tour here."
+      },
+      {
+        "key": "B12",
+        "name": "Student & Alumni Art Gallery",
+        "desc": "A bright gallery of student and alumni artwork, looked after by Prismari students."
+      },
+      {
+        "key": "B13",
+        "name": "Amphitheater",
+        "desc": "The library's stage for lectures, assemblies and the occasional drama club rehearsal."
+      },
+      {
+        "key": "B14",
+        "name": "Student Activities Center",
+        "desc": "A bookable room for registered clubs to meet, rehearse or make things."
+      },
+      {
+        "key": "B15",
+        "name": "Student Council Hall",
+        "desc": "Where the student council meets to debate the campus rules that affect students most."
+      },
+      {
+        "key": "B16",
+        "name": "Advanced Student Stacks",
+        "desc": "Restricted upper-floor shelves. You need a key from faculty or a librarian, usually only for senior thesis work."
+      },
+      {
+        "key": "B17",
+        "name": "Advanced Student Office",
+        "desc": "Private offices for senior students writing their theses."
+      },
+      {
+        "key": "B18",
+        "name": "Advanced Student Lounge",
+        "desc": "A hidden-away lounge for stressed seniors, with games and leisure reading."
+      },
+      {
+        "key": "B19",
+        "name": "The Compendium",
+        "desc": "A vast top-floor collection of ordinary books from across the multiverse. Good luck finding anything without a librarian."
+      }
+    ],
+    "playerNotes": ""
+  },
+  {
+    "id": "firejolt-cafe",
+    "name": "Firejolt Café",
+    "region": "Central Campus",
+    "emoji": "☕",
+    "description": "The most popular student hangout on campus. Firejolt serves a legendary rotating menu of spiced coffees, alchemical teas, and pastries. The atmosphere is warm, bright, and perpetually busy. The drink names are famously unpredictable.",
+    "vibe": "Warm, noisy, social hub, caffeinated chaos",
+    "commonNPCs": [
+      "Mina Lee",
+      "Zanther Bowen",
+      "Aurora Luna Wynterstarr"
+    ],
+    "activities": [
+      "Coffee and socializing",
+      "Impromptu study dates",
+      "Overhearing campus gossip",
+      "Trying the new seasonal drinks"
+    ],
+    "tags": [
+      "central",
+      "food/drink",
+      "social",
+      "popular"
+    ],
+    "mapAreas": [
+      {
+        "key": "F1",
+        "name": "Study Tables",
+        "desc": "Raised tiers of long benches where students study quietly over coffee."
+      },
+      {
+        "key": "F2",
+        "name": "Seating Area",
+        "desc": "The busy, social heart of the café, full of groups chatting over tea and coffee."
+      },
+      {
+        "key": "F3",
+        "name": "Barista Station",
+        "desc": "The counter where manager Ellina Tanglewood and her baristas will make almost any coffee or tea you can dream up."
+      },
+      {
+        "key": "F4",
+        "name": "Newsstand",
+        "desc": "A little stall selling magazines, posters, stickers and other cheap trinkets."
+      },
+      {
+        "key": "F5",
+        "name": "Fireside Lounge",
+        "desc": "Sofas, armchairs and ever-burning fireplaces. The cosiest spot in the café to escape the noise."
+      },
+      {
+        "key": "F6",
+        "name": "Quiet Room",
+        "desc": "Quieter side rooms with proper tables, better for getting coursework done."
+      }
+    ],
+    "playerNotes": ""
+  },
+  {
+    "id": "bow-end-tavern",
+    "name": "Bow's End Tavern",
+    "region": "Central Campus",
+    "emoji": "🍺",
+    "description": "At the far end of Bow's End Lane, this tavern is where students go when they want something heartier than Firejolt's menu. It has the feel of an old adventurer's inn — low ceilings, warm firelight, and enough history in the walls to satisfy any Lorehold student.",
+    "vibe": "Cozy, lived-in, slightly rowdy, stories in the walls",
+    "commonNPCs": [
+      "Greta Gorunn",
+      "Grayson Wildemere",
+      "Quentillius Melentor"
+    ],
+    "activities": [
+      "Dinner and drinks",
+      "Late-night debates",
+      "Arm wrestling",
+      "Unofficial club meetings",
+      "Celebrating exam results"
+    ],
+    "tags": [
+      "central",
+      "food/drink",
+      "social",
+      "evening",
+      "gathering"
+    ],
+    "mapAreas": [
+      {
+        "key": "E1",
+        "name": "Patio Seating",
+        "desc": "A fenced outdoor patio, open to anyone, that fills up quickly on nice evenings."
+      },
+      {
+        "key": "E2",
+        "name": "Main Dining Room",
+        "desc": "The loud, crowded main room where tables get pushed together for games and general mischief."
+      },
+      {
+        "key": "E3",
+        "name": "Servers' Station & Bar",
+        "desc": "The central bar run by student staff, watched over by tavern manager Tulk 'The Bulk' Tusktooth."
+      },
+      {
+        "key": "E4",
+        "name": "Overflow Seating",
+        "desc": "The quietest corner of the tavern, for when you actually want to hear the conversation."
+      },
+      {
+        "key": "E5",
+        "name": "Back Exit",
+        "desc": "Back corridors to the privies and the rear yard, also used for deliveries. Officially staff only."
+      },
+      {
+        "key": "E6",
+        "name": "Kitchen",
+        "desc": "Chef Curtie Axechucker's kitchen, full of bubbling cauldrons of adventurous food."
+      }
+    ],
+    "playerNotes": ""
+  },
+  {
+    "id": "rose-stage",
+    "name": "The Rose Stage",
+    "region": "Central Campus",
+    "emoji": "🎭",
+    "description": "An outdoor amphitheater where Prismari performances, college showcases, and campus-wide events are held. The stage itself is enchanted to enhance magical performances, and the surrounding rose trellises bloom year-round.",
+    "vibe": "Dramatic, beautiful, electric with performance energy",
+    "commonNPCs": [
+      "Aurora Luna Wynterstarr",
+      "Zanther Bowen",
+      "Quentillius Melentor",
+      "Mina Lee"
+    ],
+    "activities": [
+      "Watching performances",
+      "Performing in shows",
+      "Club showcases",
+      "Tryouts and auditions",
+      "Open mic nights"
+    ],
+    "tags": [
+      "central",
+      "performance",
+      "prismari",
+      "social",
+      "club"
+    ],
+    "mapAreas": [
+      {
+        "key": "R1",
+        "name": "General Seating",
+        "desc": "Weatherproofed benches for the audience, packed out during the Rose Stage Festival."
+      },
+      {
+        "key": "R2",
+        "name": "Orchestra Pit",
+        "desc": "The sunken pit for musicians, and the source of a suspicious number of festival kazoos."
+      },
+      {
+        "key": "R3",
+        "name": "Main Stage",
+        "desc": "The big oval main stage, with moving sections so it's accessible to everyone."
+      },
+      {
+        "key": "R4",
+        "name": "Backstage Doors",
+        "desc": "Where performers wait for their cues during plays. Locked at night."
+      },
+      {
+        "key": "R5",
+        "name": "Rose Room",
+        "desc": "The dressing and make-up room for performers before a show."
+      },
+      {
+        "key": "R6",
+        "name": "Storage Hall",
+        "desc": "Short corridors linking the annex to its storage rooms."
+      },
+      {
+        "key": "R7",
+        "name": "Stage Storage Area",
+        "desc": "Prop and equipment storage, mostly belonging to the Playactors Drama Guild."
+      }
+    ],
+    "playerNotes": ""
+  },
+  {
+    "id": "strixhaven-stadium",
+    "name": "Strixhaven Stadium",
+    "region": "Central Campus",
+    "emoji": "🏟️",
+    "description": "A large magical stadium where Mage Tower games, intramural competitions, and college athletic events are held. The enchanted playing field can be reconfigured for different events, and the seating magically adjusts to accommodate any crowd size.",
+    "vibe": "Competitive, electric, crowd energy",
+    "commonNPCs": [
+      "Zanther Bowen",
+      "Greta Gorunn",
+      "Rubina Larkingdale"
+    ],
+    "activities": [
+      "Watching Mage Tower games",
+      "Intramural events",
+      "Cheering squad performances",
+      "Club showcases"
+    ],
+    "tags": [
+      "central",
+      "sports",
+      "club",
+      "social",
+      "competitive"
+    ],
+    "playerNotes": ""
+  },
+  {
+    "id": "central-campus",
+    "name": "Central Campus Commons",
+    "region": "Central Campus",
+    "emoji": "🌳",
+    "description": "The shared green space at the heart of Strixhaven. Enchanted benches, magical fountains, and paths connecting all five college campuses converge here. Students from every college mix here — it's the best place for cross-college interaction.",
+    "vibe": "Open, inclusive, a little bit of everything",
+    "commonNPCs": [
+      "Multiple — all colleges intersect here"
+    ],
+    "activities": [
+      "Between-class socializing",
+      "Outdoor study",
+      "Club recruiting",
+      "Campus events",
+      "People-watching"
+    ],
+    "tags": [
+      "central",
+      "social",
+      "all-college",
+      "outdoor"
+    ],
+    "playerNotes": ""
+  },
+  {
+    "id": "dormitories",
+    "name": "Student Dormitories",
+    "region": "Central Campus",
+    "emoji": "🏠",
+    "description": "First-year students live in the shared dormitory halls before being sorted to their college residences. The halls are a mix of cozy and chaotic — enchanted doors, midnight snack summoning, and the occasional magical incident.",
+    "vibe": "Cozy chaos, first-year bonding, late-night energy",
+    "commonNPCs": [
+      "Rotating cast of first-year students"
+    ],
+    "activities": [
+      "Late-night conversations",
+      "Study groups",
+      "Minor magical accidents",
+      "Making friends and rivals"
+    ],
+    "tags": [
+      "central",
+      "social",
+      "residential",
+      "first-year"
+    ],
+    "playerNotes": ""
+  },
+  {
+    "id": "lorehold-campus",
+    "name": "Lorehold Campus",
+    "region": "Lorehold",
+    "emoji": "🏛️",
+    "description": "A campus that looks like it was built on top of several older campuses and just stopped caring. Ruins of previous structures are incorporated into current ones. Spirit echoes drift between classes. Stone columns from three different eras stand together comfortably.",
+    "vibe": "Ancient, layered, haunted in a comfortable way, scholarly",
+    "commonNPCs": [
+      "Greta Gorunn",
+      "Javenesh Stoutclaw",
+      "Cadoras Damellawar"
+    ],
+    "activities": [
+      "Attending history lectures",
+      "Spirit communication practice",
+      "Campus excavations",
+      "Ruin exploration"
+    ],
+    "tags": [
+      "lorehold",
+      "study",
+      "mystery",
+      "ruins"
+    ],
+    "playerNotes": ""
+  },
+  {
+    "id": "prismari-campus",
+    "name": "Prismari Campus",
+    "region": "Prismari",
+    "emoji": "🎨",
+    "description": "Prismari campus looks like it was designed by someone who wanted to test how much art could fit in one place. Every surface is painted, sculpted, or enchanted. Art installations shift and move. The sound of rehearsals drifts from every building.",
+    "vibe": "Vibrant, colorful, constantly in motion, creative overflow",
+    "commonNPCs": [
+      "Aurora Luna Wynterstarr",
+      "Mina Lee",
+      "Quentillius Melentor",
+      "Zanther Bowen"
+    ],
+    "activities": [
+      "Art studios",
+      "Performance rehearsals",
+      "Elemental display practice",
+      "Creative workshops"
+    ],
+    "tags": [
+      "prismari",
+      "performance",
+      "art",
+      "social"
+    ],
+    "playerNotes": ""
+  },
+  {
+    "id": "quandrix-campus",
+    "name": "Quandrix Campus",
+    "region": "Quandrix",
+    "emoji": "🌀",
+    "description": "Quandrix campus follows rules of geometry that aren't quite the same as normal architecture. Buildings are at angles that seem wrong until you walk into them and find they feel perfectly natural. The hedge gardens rearrange themselves according to mathematical principles. Students occasionally get lost for hours.",
+    "vibe": "Disorienting, calm, intellectually immersive",
+    "commonNPCs": [
+      "Larine Arneza",
+      "Nora Ann Wu",
+      "Tilana Kapule",
+      "Drazhomir Yavnak"
+    ],
+    "activities": [
+      "Advanced theory classes",
+      "Fractal meditation gardens",
+      "Theoretical study groups"
+    ],
+    "tags": [
+      "quandrix",
+      "study",
+      "abstract"
+    ],
+    "playerNotes": ""
+  },
+  {
+    "id": "silverquill-campus",
+    "name": "Silverquill Campus",
+    "region": "Silverquill",
+    "emoji": "✒️",
+    "description": "Sleek, elegant, and operating on a permanently high aesthetic standard. The campus is mostly black and silver, with sharp architectural lines. Debate halls echo with the crackle of rhetorical magic. The ink constructs serve as assistants, scribes, and reminders that words have weight here.",
+    "vibe": "Sharp, elegant, high-pressure, impeccably styled",
+    "commonNPCs": [
+      "Grayson Wildemere",
+      "Rubina Larkingdale",
+      "Shuvadri Glittermaw"
+    ],
+    "activities": [
+      "Debate practice",
+      "Rhetorical magic workshops",
+      "Composition seminars",
+      "Poetry slams"
+    ],
+    "tags": [
+      "silverquill",
+      "study",
+      "debate",
+      "social"
+    ],
+    "playerNotes": ""
+  },
+  {
+    "id": "witherbloom-campus",
+    "name": "Witherbloom Campus",
+    "region": "Witherbloom",
+    "emoji": "🌿",
+    "description": "Built on the edge of Sedgemoor, Witherbloom campus has the feel of a gothic herbalist's garden that became a university. Bioluminescent fungi light pathways at night. The buildings are partially overgrown, intentionally. The air smells of earth and something ancient.",
+    "vibe": "Earthy, atmospheric, quietly beautiful, comfortable with darkness",
+    "commonNPCs": [
+      "Melwythorne",
+      "Rosie Wuzfeddlims",
+      "Urzmaktok Grojsh"
+    ],
+    "activities": [
+      "Herbalism labs",
+      "Bog foraging",
+      "Life/death magic practice",
+      "Cauldron work"
+    ],
+    "tags": [
+      "witherbloom",
+      "study",
+      "nature",
+      "gothic"
+    ],
+    "playerNotes": ""
+  },
+  {
+    "id": "sedgemoor",
+    "name": "Sedgemoor",
+    "region": "Witherbloom",
+    "emoji": "🐸",
+    "description": "The vast wetland adjacent to Witherbloom campus. Sedgemoor is wild magical territory — home to strange creatures, rare ingredients, and the occasional manifestation of ancient life energy. Students come here to collect ingredients, conduct experiments, and sometimes to think.",
+    "vibe": "Wild, mysterious, alive with magic, slightly dangerous",
+    "commonNPCs": [
+      "Melwythorne",
+      "Rosie Wuzfeddlims"
+    ],
+    "activities": [
+      "Ingredient foraging",
+      "Field biology studies",
+      "Specimen collection",
+      "Quiet contemplation"
+    ],
+    "tags": [
+      "witherbloom",
+      "outdoor",
+      "mystery",
+      "nature",
+      "foraging"
+    ],
+    "mapAreas": [
+      {
+        "key": "S1",
+        "name": "Marsh Banks",
+        "desc": "The muddy edge of the marsh, with rickety docks. The Witherbloom boats are usually all out on assignments."
+      },
+      {
+        "key": "S2",
+        "name": "South Islet",
+        "desc": "A small islet where students gather spell components. Watch your footing on the soggy west side."
+      },
+      {
+        "key": "S3",
+        "name": "Central Islet",
+        "desc": "The biggest islet here, with two research sheds and an ancient tree stump between them."
+      },
+      {
+        "key": "S4",
+        "name": "South Research Shed",
+        "desc": "A research shed stocked with Witherbloom harvesting gear for moss and fungi."
+      },
+      {
+        "key": "S5",
+        "name": "North Research Shed",
+        "desc": "A shed where Witherbloom students and faculty meet when classes are held out in the bayou."
+      },
+      {
+        "key": "S6",
+        "name": "East Islet",
+        "desc": "Another islet for gathering spell components. Students say it's best approached carefully."
+      },
+      {
+        "key": "S7",
+        "name": "Underwater Spring",
+        "desc": "A bubbling spring under the swamp's surface. Something about the water here doesn't feel right."
+      }
+    ],
+    "playerNotes": ""
+  },
+  {
+    "id": "campus-store",
+    "name": "Strixhaven Campus Store",
+    "region": "Central Campus",
+    "emoji": "🛍️",
+    "description": "The campus store stocks everything a student mage could need — spell components, notebooks enchanted with organizational magic, college-branded gear, and snacks from every corner of the multiverse.",
+    "vibe": "Practical, cluttered, unexpectedly magical inventory",
+    "commonNPCs": [
+      "Various — popular student gathering spot"
+    ],
+    "activities": [
+      "Shopping for supplies",
+      "Browsing curiosities",
+      "Picking up ordered components"
+    ],
+    "tags": [
+      "central",
+      "job",
+      "practical"
+    ],
+    "playerNotes": ""
+  }
+]
